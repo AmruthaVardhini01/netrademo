@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -11,6 +12,7 @@ body {
     min-height: 100vh;
 }
 
+/* Topbar */
 .topbar {
     background: #111f34;
     min-height: 82px;
@@ -96,176 +98,6 @@ button:hover {
     background: #1765c3;
 }
 
-.page {
-    padding: 35px 5%;
-}
-
-.page p {
-    color: #91a8c5;
-}
-
-.rstatus-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 16px;
-    margin-bottom: 30px;
-}
-
-.rstatus-card {
-    background: #14243a;
-    border: 1px solid #2a4262;
-    border-radius: 12px;
-    padding: 22px;
-    transition: 0.2s;
-}
-.rstatus-card:hover{
-    border-color: #438cff;
-    transform: translateY(-3px);
-}
-
-.rstatus-card span{
-    color: #91a8c5;
-    font-size: 10px;
-    letter-spacing: 1px;
-    font-weight: bold;
-}
-
-.rstatus-card h2{
-    color: #54a5ff;
-    font-size: 29px;
-    margin: 14px 0 8px;
-}
-
-.rstatus-card p{
-    color: #91a8c5;
-    font-size: 12px;
-}
-/* Fleet Overview */
-.fleet-section {
-    width: 100%;
-    padding: 20px 2.75%;
-}
-.fleet-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 22px;
-}
-.fleet-heading h1 {
-    font-size: 30px;
-    margin-bottom: 9px;
-    color: #f0f4fa;
-}
-.fleet-heading p {
-    color: #9bb5d1;
-    font-size: 18px;
-}
-.live-badge {
-    background: #073e36;
-    color: #39d5a3;
-    border-radius: 25px;
-    padding: 10px 16px;
-    font-size: 13px;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-}
-.live-dot {
-    width: 7px;
-    height: 7px;
-    background: #39d5a3;
-    border-radius: 50%;
-}
-.fleet-panel {
-    background: #304c67;
-    border: 1px solid #d0dce7;
-    border-radius: 8px;
-    padding: 27px 26px 24px;
-}
-.panel-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 25px;
-}
-.panel-header h2 {
-    font-size: 20px;
-    margin-bottom: 8px;
-    color: #f0f4fa;
-}
-.panel-header p {
-    font-size: 14px;
-    color: #a9bfd5;
-}
-#roverSearch {
-    width: 212px;
-    padding: 13px;
-    background: #07182b;
-    border: 1px solid #243b54;
-    border-radius: 7px;
-    color: white;
-    font-size: 14px;
-    outline: none;
-}
-#roverSearch::placeholder {
-    color: #8496aa;
-}
-#roverSearch:focus {
-    border-color: #55a3ff;
-}
-.table-container {
- width: 100%;
-    overflow-x: auto;
-}
-table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-    min-width: 850px;
-}
-thead th {
-    color: #a9bfd5;
-    font-size: 13px;
-    padding: 13px;
-    border-bottom: 1px solid #55a3ff;
-}
-tbody td {
-    padding: 16px 13px;
-    font-size: 14px;
-    color: #edf3fa;
-    border-bottom: 1px solid rgba(22, 48, 72, 0.35);
-}
-tbody tr:hover {
-    background: #274b70;
-}
-tbody tr:first-child {
-    background: #25496d;
-}
-.table-note {
-    color: #a9bfd5;
-    font-size: 16px;
-    margin-top: 12px;
-}
-/* Mobile Responsive */
-@media (max-width: 600px) {
-    .fleet-heading {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 15px;
-    }
-    .panel-header {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 18px;
-    }
-    #roverSearch {
-        width: 100%;
-    }
-    .fleet-panel {
-        padding: 18px 14px;
-    }
-}
-
 /* Dashboard Layout */
 .dashboard {
     width: 100%;
@@ -278,6 +110,37 @@ tbody tr:first-child {
     grid-template-columns: repeat(4, 1fr);
     gap: 16px;
     margin-bottom: 32px;
+}
+
+.rstatus-card {
+    background: #14243a;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.rstatus-card:hover {
+    border-color: #438cff;
+    transform: translateY(-3px);
+}
+
+.rstatus-card span {
+    color: #91a8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.rstatus-card h2 {
+    color: #54a5ff;
+    font-size: 29px;
+    margin: 14px 0 8px;
+}
+
+.rstatus-card p {
+    color: #91a8c5;
+    font-size: 12px;
 }
 
 /* Fleet Overview */
@@ -323,7 +186,7 @@ tbody tr:first-child {
     border-radius: 50%;
 }
 
-/* Main Fleet Container */
+/* Fleet Container */
 .fleet-container {
     background: #14243a;
     border: 1px solid #2a4262;
@@ -363,6 +226,10 @@ tbody tr:first-child {
     outline: none;
 }
 
+#roverSearch::placeholder {
+    color: #8496aa;
+}
+
 #roverSearch:focus {
     border-color: #54a5ff;
 }
@@ -380,7 +247,6 @@ tbody tr:first-child {
     text-align: left;
 }
 
-/* Table Heading */
 .fleet-table thead th {
     color: #9bb5d1;
     font-size: 12px;
@@ -389,7 +255,6 @@ tbody tr:first-child {
     border-bottom: 1px solid #438cff;
 }
 
-/* Table Rows */
 .fleet-table tbody td {
     padding: 15px 13px;
     font-size: 13px;
@@ -403,20 +268,55 @@ tbody tr:first-child {
     font-weight: bold;
 }
 
-/* First Row Highlight */
-.fleet-table tbody tr:first-child {
+/* Rover Selection */
+.fleet-table tbody tr {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.fleet-table tbody tr.selected-rover {
     background: #25496d;
     outline: 1px solid #438cff;
 }
 
-/* Hover Effect */
 .fleet-table tbody tr:hover {
     background: #274b70;
 }
 
-/* Last Row */
+.fleet-table tbody tr.selected-rover:hover {
+    background: #287ee8;
+}
+
 .fleet-table tbody tr:last-child td {
     border-bottom: none;
+}
+
+/* Rover Media Section */
+.rover-media {
+    margin-top: 27px;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.media-box {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #08111f;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.media-box img,
+.media-box video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
 }
 
 /* Responsive Design */
@@ -427,6 +327,10 @@ tbody tr:first-child {
 
     .fleet-container {
         padding: 18px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
     }
 }
 
@@ -448,6 +352,18 @@ tbody tr:first-child {
     }
 
     .rstatus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .header-right {
+        flex-wrap: wrap;
+    }
+
+    .media-grid {
         grid-template-columns: 1fr;
     }
 }
